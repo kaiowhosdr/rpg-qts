@@ -1,4 +1,4 @@
-// NOME COMPLETO DO ALUNO 3
+// KAIO FÁBIO DE SOUZA SILVA
 
 const { conjurarFeitico, dividirDanoMagico } = require("../src/magia");
 
