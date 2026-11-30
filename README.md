@@ -8,7 +8,7 @@ Módulo central de um jogo de RPG, testado com **Jest**.
 
 | Módulo | Arquivo | Aluno |
 |--------|---------|-------|
-| Combate | `src/combate.js` | Aluno 1 |
+| Combate | `src/combate.js` | SARA LUIZA |
 | Inventário | `src/inventario.js` | Aluno 2 |
 | Magia | `src/magia.js` | KAIO FÁBIO |
 | Ficha de Personagem | `src/ficha.js` | Aluno 4 |
