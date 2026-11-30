@@ -1,36 +1,28 @@
-# RPG - Qualidade e Teste de Software
+# Sistema Base de RPG — Módulo de Combate
 
-Trabalho Final da disciplina de Qualidade e Teste de Software (IF Sudeste MG - Campus Juiz de Fora).
+Parte do trabalho final de Qualidade e Teste de Software.
 
-Módulo central de um jogo de RPG, testado com **Jest**.
+## Estrutura
 
-## Módulos
+- `src/combate.js`: funções para calcular dano e cura.
+- `tests/combate.test.js`: testes automatizados com Jest.
 
-| Módulo | Arquivo | Aluno |
-|--------|---------|-------|
-| Combate | `src/combate.js` | SARA LUIZA |
-| Inventário | `src/inventario.js` | Aluno 2 |
-| Magia | `src/magia.js` | KAIO FÁBIO |
-| Ficha de Personagem | `src/ficha.js` | Aluno 4 |
-| Validação e XP | `src/validacao.js` | Aluno 5 |
+## Requisitos
 
-## Como rodar
+- Node.js e npm instalados.
+
+## Como executar
+
+No terminal, dentro desta pasta, execute:
 
 ```bash
 npm install
 npm test
 ```
 
-Para ver a cobertura:
+## Regras implementadas
 
-```bash
-npm test -- --coverage
-```
+- `calcularDano(vidaAtual, dano)`: subtrai o dano e impede que a vida fique abaixo de zero.
+- `calcularCura(vidaAtual, cura, vidaMaxima)`: soma a cura e impede que a vida ultrapasse o máximo.
 
-## Integrantes
-
-- Aluno 1 - SARA LUIZA DOS SANTOS MARTINS
-- Aluno 2 - NOME COMPLETO
-- Aluno 3 - KAIO FÁBIO DE SOUZA SILVA
-- Aluno 4 - NOME COMPLETO
-- Aluno 5 - NOME COMPLETO
+As funções também rejeitam valores inválidos ou negativos.

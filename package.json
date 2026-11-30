@@ -1,15 +1,12 @@
 {
-  "name": "rpg-qualidade-teste",
+  "name": "trabalho-final-qualidade-software",
   "version": "1.0.0",
-  "description": "Módulo central de um RPG testado com Jest - Trabalho Final de Qualidade e Teste de Software",
-  "main": "index.js",
+  "description": "Módulo de combate do Sistema Base de RPG - Aluno 1",
+  "main": "src/combate.js",
   "scripts": {
     "test": "jest"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
   "devDependencies": {
-    "jest": "^29.7.0"
+    "jest": "^30.2.0"
   }
 }
