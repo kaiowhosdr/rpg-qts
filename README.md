@@ -10,7 +10,7 @@ Módulo central de um jogo de RPG, testado com **Jest**.
 |--------|---------|-------|
 | Combate | `src/combate.js` | Aluno 1 |
 | Inventário | `src/inventario.js` | Aluno 2 |
-| Magia | `src/magia.js` | Aluno 3 |
+| Magia | `src/magia.js` | KAIO FÁBIO |
 | Ficha de Personagem | `src/ficha.js` | Aluno 4 |
 | Validação e XP | `src/validacao.js` | Aluno 5 |
 
