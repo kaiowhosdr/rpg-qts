@@ -31,6 +31,6 @@ npm test -- --coverage
 
 - Aluno 1 - NOME COMPLETO
 - Aluno 2 - NOME COMPLETO
-- Aluno 3 - NOME COMPLETO
+- Aluno 3 - KAIO FÁBIO DE SOUZA SILVA
 - Aluno 4 - NOME COMPLETO
 - Aluno 5 - NOME COMPLETO
