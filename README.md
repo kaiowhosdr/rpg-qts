@@ -29,7 +29,7 @@ npm test -- --coverage
 
 ## Integrantes
 
-- Aluno 1 - NOME COMPLETO
+- Aluno 1 - SARA LUIZA DOS SANTOS MARTINS
 - Aluno 2 - NOME COMPLETO
 - Aluno 3 - KAIO FÁBIO DE SOUZA SILVA
 - Aluno 4 - NOME COMPLETO
